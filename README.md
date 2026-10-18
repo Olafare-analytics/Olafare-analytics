@@ -1,97 +1,122 @@
-# Hi, I'm Sikiru Olafare 👋
 
-I am a **Data Analyst and Statistics graduate** with experience using **Excel, SQL, Power BI, Python, R, SPSS, Stata, and statistical techniques** to transform complex datasets into clear, actionable insights.
+# Hi, I'm Olafare Sikiru 👋
 
-I hold a **B.Sc. in Statistics from the University of Ilorin** and I am currently pursuing an **M.Sc. in Statistics**.
+### Data Analyst | Business Intelligence | Statistics | Python | Power BI
 
-My interests include **business intelligence, healthcare analytics, statistical modelling, predictive analytics, machine learning, optimisation, data visualisation, and evidence-based decision-making**.
+I'm a Data Analyst and Statistics graduate based in Nigeria, with professional experience in data analysis, research, business reporting, and data quality management.
 
-## Technical Skills
+I specialize in transforming raw data into meaningful insights using Microsoft Excel, Power BI, Python, R, SQL, and statistical analysis.
 
-## Technical Skills
+My work includes building interactive dashboards, analyzing business performance, developing predictive models, and communicating findings to support data-driven decision-making.
 
-- **Statistical Analysis:** Descriptive statistics, inferential statistics, regression analysis, hypothesis testing, and statistical modelling
-- **Excel:** PivotTables, PivotCharts, dashboards, Solver, data cleaning, and KPI analysis
-- **SQL:** Data querying, joins, aggregation, filtering, and data manipulation
-- **Power BI:** Data modelling, DAX, interactive dashboards, and reporting
-- **Python:** Pandas, NumPy, Matplotlib, Scikit-learn
-- **R:** Statistical analysis, modelling, and data visualisation
-- **SPSS & Stata:** Statistical analysis, regression, hypothesis testing, and research data analysis
-- **Machine Learning:** Classification, predictive modelling, feature engineering, and model evaluation
-- **Business Intelligence:** KPI development, reporting, dashboard design, and insight generation
+I hold a B.Sc. in Statistics from the University of Ilorin and am currently pursuing an M.Sc. in Statistics.
 
-## Education
+### 🔍 Areas of Expertise
 
-- **M.Sc. Statistics** — University of Ilorin *(In Progress)*
-- **B.Sc. Statistics** — University of Ilorin
+- Data Analysis and Visualization
+- Business Intelligence and KPI Reporting
+- Microsoft Excel and Power BI Dashboards
+- Data Cleaning and Quality Assurance
+- Statistical Analysis and Research
+- Python and R Programming
+- Predictive Analytics and Machine Learning
+- Business Performance and Operational Analysis
 
-## Professional Background
+### 🛠️ Technical Skills
 
-I have practical experience across **data analysis, statistical research, business intelligence, machine learning, and analytics training**.
+**Data Analysis:** Excel, Power BI, Python, R, SQL, SPSS, Stata
 
-My work has involved:
+**Business Intelligence:** Power BI, Power Query, DAX, Excel Dashboards
 
-- Analysing and interpreting complex datasets
-- Building data visualisations and analytical reports
-- Applying statistical and machine learning techniques
-- Supporting evidence-based decision-making
-- Conducting research and data preparation
-- Delivering training in Excel, R, Python, and Power BI
+**Python Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib
 
-## Featured Projects
+**Statistical Techniques:** Descriptive Statistics, Regression Analysis, Hypothesis Testing
 
-### 📊 Superstore Sales Dashboard
-
-Developed an interactive Microsoft Excel dashboard analysing approximately **$2.30M in sales**, **$286K in profit**, customer segments, product categories, and sales trends.
-
-**Key skills:** Excel, PivotTables, PivotCharts, KPI Analysis, Dashboard Design, Business Intelligence
-
-[View Project](https://github.com/Olafare-analytics/superstore-sales-dashboard)
+**Productivity:** ChatGPT, Google Workspace, Zoom, Slack
 
 ---
 
-### 🩸 Blood Transfusion Risk Prediction
+## 📊 Featured Projects
 
-Developed a machine learning model to predict in-hospital blood transfusion risk using clinical data, demonstrating the application of predictive analytics in healthcare.
+### 1. HR Workforce Analytics Dashboard | Power BI
 
-**Key skills:** Python, Machine Learning, Classification, Predictive Modelling, Model Evaluation
+Developed an interactive Power BI dashboard analyzing 1,470 employee records to support workforce monitoring and HR reporting.
 
-[View Project](https://github.com/Olafare-analytics/blood-transfusion-risk-prediction)
+**Key Highlights:**
+- Analyzed workforce composition by gender and job level.
+- Created interactive KPI cards and slicers.
+- Monitored workforce distribution by service years.
+- Developed a promotion review classification based on a 10-year analytical threshold.
+- Identified 72 employees meeting the defined promotion review criterion.
+- Created an employee-level promotion monitoring report.
+
+**Tools:** Power BI, Power Query, DAX
+
+🔗 [View HR Workforce Analytics Project](https://github.com/Olafare-analytics/hr-workforce-analytics-powerbi)
 
 ---
 
-### 📚 Module Selection Optimisation
+### 2. Superstore Sales Performance Dashboard | Excel
 
-Built an optimisation model using **Binary Integer Programming and Excel Solver** to maximise module satisfaction while satisfying scheduling and selection constraints.
+Developed an interactive Excel dashboard analyzing 9,994 retail transactions, approximately $2.3 million in sales, and $286,400 in profit.
 
-**Key skills:** Optimisation, Excel Solver, Binary Integer Programming, Decision Analysis
+**Key Highlights:**
+- Analyzed sales and profitability trends.
+- Evaluated product and customer segment performance.
+- Developed KPI reports and interactive visualizations.
+- Identified business performance patterns to support decision-making.
 
-[View Project](https://github.com/Olafare-analytics/module-selection-optimisation)
+**Tools:** Microsoft Excel, PivotTables, PivotCharts
 
-## Areas of Interest
+🔗 [View Superstore Sales Dashboard](https://github.com/Olafare-analytics/superstore-sales-dashboard)
 
-- Data Analytics
-- Business Intelligence
-- Healthcare Analytics
-- Machine Learning
-- Predictive Modelling
-- Data Visualisation
-- Optimisation and Decision Analytics
+---
 
-## Current Focus
+### 3. Decision Optimization Using Excel Solver
 
-I am currently expanding my portfolio through projects in:
+Developed a binary integer programming model to support decision-making under multiple constraints.
 
-- Business Intelligence and dashboard development
-- SQL-based data analysis
-- Healthcare and public health analytics
-- Statistical modelling
-- Predictive machine learning
-- Data-driven decision support
+**Key Highlights:**
+- Applied mathematical optimization techniques.
+- Used Excel Solver to evaluate feasible decisions.
+- Developed a structured model for resource allocation and decision optimization.
 
-## Let's Connect
+**Tools:** Excel Solver, Mathematical Optimization
 
-I am open to opportunities in **Data Analysis, Business Intelligence, Healthcare Analytics, Research Analytics, and related data-driven roles**.
+🔗 [View Optimization Project](https://github.com/Olafare-analytics/module-selection-optimization)
 
-- **Email:** olafare8@gmail.com
-- **GitHub:** [Olafare-analytics](https://github.com/Olafare-analytics)
+---
+
+### 4. Predictive Healthcare Analytics | Machine Learning
+
+Developed predictive machine learning models using a healthcare dataset containing more than 249,000 patient records.
+
+**Key Highlights:**
+- Performed data preparation and feature engineering.
+- Applied Logistic Regression, Random Forest, and XGBoost.
+- Evaluated classification performance using appropriate metrics.
+- Achieved a reported ROC-AUC score of 0.85.
+
+**Tools:** Python, Pandas, Scikit-learn, Machine Learning
+
+🔗 [View Machine Learning Project](https://github.com/Olafare-analytics/blood-transfusion-risk-prediction)
+
+---
+
+## 🎓 Education
+
+**M.Sc. Statistics (In Progress)**
+University of Ilorin, Nigeria
+
+**B.Sc. Statistics**
+University of Ilorin, Nigeria
+
+---
+
+## 📫 Connect With Me
+
+**Email:** olafare8@gmail.com
+
+**GitHub:** https://github.com/Olafare-analytics
+
+I'm interested in opportunities involving Data Analysis, Business Intelligence, Reporting Analytics, and Data-Driven Business Operations.
