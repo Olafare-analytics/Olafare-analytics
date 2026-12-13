@@ -9,8 +9,7 @@ I specialize in transforming raw data into meaningful insights using Microsoft E
 
 My work includes building interactive dashboards, analyzing business performance, developing predictive models, and communicating findings to support data-driven decision-making.
 
-I hold a B.Sc. in Statistics from the University of Ilorin and am currently pursuing an M.Sc. in Statistics.
-
+I hold a B.Sc. in Statistics from the University of Ilorin and M.Sc. in Data Science and Analytics.
 ### 🔍 Areas of Expertise
 
 - Data Analysis and Visualization
@@ -105,8 +104,8 @@ Developed predictive machine learning models using a healthcare dataset containi
 
 ## 🎓 Education
 
-**M.Sc. Statistics (In Progress)**
-University of Ilorin, Nigeria
+**M.Sc. Data Science and Analytics**
+
 
 **B.Sc. Statistics**
 University of Ilorin, Nigeria
